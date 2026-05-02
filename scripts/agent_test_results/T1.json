@@ -1,0 +1,13 @@
+{
+  "cascade_missing": null,
+  "cascade_nudge": null,
+  "conversation_id": "c486c7fb-1e02-4526-b978-50d4208fd8ee",
+  "reply": "Отлично — у нас направление Египет. Следующий вопрос один: откуда удобнее вылетать клиенту?",
+  "slots_collected": {
+    "Направление": "Египет"
+  },
+  "source": "agent",
+  "tool_trace": [],
+  "tour_cards": [],
+  "turn_intent": null
+}

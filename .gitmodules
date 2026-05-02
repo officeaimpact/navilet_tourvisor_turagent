@@ -1,0 +1,6 @@
+[submodule ".sources/mgp_v2"]
+	path = .sources/mgp_v2
+	url = https://github.com/rebekaee1/mgp_v2
+[submodule ".sources/naviletai"]
+	path = .sources/naviletai
+	url = https://github.com/officeaimpact/naviletai
